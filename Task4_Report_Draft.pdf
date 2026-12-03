@@ -1,0 +1,98 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4684 >>
+stream
+BT /F2 18 Tf 1 0 0 1 161 795 Tm (Representation learning: Task 4) Tj ET
+BT /F2 14 Tf 1 0 0 1 54 752 Tm (Comparison report | Draft pending experimental execution) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 720 Tm (This draft contains the experimental design and interpretation framework. No datasets were available in the) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 708 Tm (execution environment, so numerical results and reconstruction samples are not yet available. The last cell of) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 696 Tm (Task 3 generates the complete PDF from the six measured result files and sample grids produced by the) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 684 Tm (notebooks.) Tj ET
+BT /F2 14 Tf 1 0 0 1 54 649 Tm (Experimental design) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 617 Tm (Both datasets use 50,000 training and 10,000 test images, with 28 x 28 grayscale pixels scaled to [0,1].) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 605 Tm (MNIST provides 60,000 training images originally, so a reproducible stratified subset of 50,000 is selected.) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 593 Tm (CIFAR-10 is converted to grayscale and resized. All methods produce 28-dimensional representations.) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 573 Tm (PCA uses exact centered SVD. The shallow autoencoder uses a 784-28-784 architecture with ReLU and) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 561 Tm (sigmoid activations. The convolutional autoencoder uses spatial convolutions, downsampling, a 28-unit linear) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 549 Tm (bottleneck and an upsampling decoder. Both neural models use Adam, MSE, batch size 128, a 10% validation) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 537 Tm (split, learning-rate reduction and early stopping.) Tj ET
+BT /F2 14 Tf 1 0 0 1 54 502 Tm (Results to be populated by Task 3) Tj ET
+0.86 0.90 0.95 rg 70 471 454 22 re f 0 0 0 rg
+BT /F2 10 Tf 1 0 0 1 76 478 Tm (Dataset) Tj ET
+BT /F2 10 Tf 1 0 0 1 161 478 Tm (Method) Tj ET
+BT /F2 10 Tf 1 0 0 1 253 478 Tm (PSNR \(dB\)) Tj ET
+BT /F2 10 Tf 1 0 0 1 345 478 Tm (Test acc.) Tj ET
+BT /F2 10 Tf 1 0 0 1 437 478 Tm (5-fold CV) Tj ET
+BT /F1 10 Tf 1 0 0 1 76 456 Tm (MNIST) Tj ET
+BT /F1 10 Tf 1 0 0 1 161 456 Tm (PCA) Tj ET
+BT /F1 10 Tf 1 0 0 1 253 456 Tm (Pending) Tj ET
+BT /F1 10 Tf 1 0 0 1 345 456 Tm (Pending) Tj ET
+BT /F1 10 Tf 1 0 0 1 437 456 Tm (Pending) Tj ET
+0.95 0.96 0.97 rg 70 427 454 22 re f 0 0 0 rg
+BT /F1 10 Tf 1 0 0 1 76 434 Tm (MNIST) Tj ET
+BT /F1 10 Tf 1 0 0 1 161 434 Tm (Dense AE) Tj ET
+BT /F1 10 Tf 1 0 0 1 253 434 Tm (Pending) Tj ET
+BT /F1 10 Tf 1 0 0 1 345 434 Tm (Pending) Tj ET
+BT /F1 10 Tf 1 0 0 1 437 434 Tm (Pending) Tj ET
+BT /F1 10 Tf 1 0 0 1 76 412 Tm (MNIST) Tj ET
+BT /F1 10 Tf 1 0 0 1 161 412 Tm (Conv AE) Tj ET
+BT /F1 10 Tf 1 0 0 1 253 412 Tm (Pending) Tj ET
+BT /F1 10 Tf 1 0 0 1 345 412 Tm (Pending) Tj ET
+BT /F1 10 Tf 1 0 0 1 437 412 Tm (Pending) Tj ET
+0.95 0.96 0.97 rg 70 383 454 22 re f 0 0 0 rg
+BT /F1 10 Tf 1 0 0 1 76 390 Tm (CIFAR-10) Tj ET
+BT /F1 10 Tf 1 0 0 1 161 390 Tm (PCA) Tj ET
+BT /F1 10 Tf 1 0 0 1 253 390 Tm (Pending) Tj ET
+BT /F1 10 Tf 1 0 0 1 345 390 Tm (Pending) Tj ET
+BT /F1 10 Tf 1 0 0 1 437 390 Tm (Pending) Tj ET
+BT /F1 10 Tf 1 0 0 1 76 368 Tm (CIFAR-10) Tj ET
+BT /F1 10 Tf 1 0 0 1 161 368 Tm (Dense AE) Tj ET
+BT /F1 10 Tf 1 0 0 1 253 368 Tm (Pending) Tj ET
+BT /F1 10 Tf 1 0 0 1 345 368 Tm (Pending) Tj ET
+BT /F1 10 Tf 1 0 0 1 437 368 Tm (Pending) Tj ET
+0.95 0.96 0.97 rg 70 339 454 22 re f 0 0 0 rg
+BT /F1 10 Tf 1 0 0 1 76 346 Tm (CIFAR-10) Tj ET
+BT /F1 10 Tf 1 0 0 1 161 346 Tm (Conv AE) Tj ET
+BT /F1 10 Tf 1 0 0 1 253 346 Tm (Pending) Tj ET
+BT /F1 10 Tf 1 0 0 1 345 346 Tm (Pending) Tj ET
+BT /F1 10 Tf 1 0 0 1 437 346 Tm (Pending) Tj ET
+BT /F2 14 Tf 1 0 0 1 54 317 Tm (Evaluation and interpretation) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 285 Tm (Mean PSNR is calculated per image before averaging. Logistic regression is evaluated both on the held-out) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 273 Tm (test set and via stratified five-fold CV on the fixed encoded test features. Scaling is fitted inside each classifier) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 261 Tm (fold. PCA is a linear baseline; the dense AE permits nonlinear representations; the convolutional AE exploits) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 249 Tm (spatial structure. Higher PSNR need not imply higher classification accuracy. These are hypotheses, not) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 237 Tm (measured conclusions.) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 217 Tm (Sample images: the generated report will contain six grids, each with ten original and ten reconstructed) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 205 Tm (images, using matching seeded test indices across methods. Inspect these alongside the loss curves and) Tj ET
+BT /F1 10 Tf 1 0 0 1 54 193 Tm (metrics before drawing final conclusions.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5131
+%%EOF
